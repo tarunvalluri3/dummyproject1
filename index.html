@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Digital Services Company</title>
+  <link rel="stylesheet" href="index.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <div class="logo">DevStudio</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home1">Home 1</a></li>
+          <li><a href="#home2">Home 2</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#service-details">Service Details</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME PAGE 1: GENERAL SERVICES -->
+    <section id="home1" class="hero hero-general">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Modern Digital Services for Growing Brands</h1>
+          <p>
+            We help startups and businesses build, launch, and scale digital
+            products with clean design and reliable development.
+          </p>
+          <a href="#services" class="btn">View Our Services</a>
+        </div>
+        <div class="hero-image">
+          <img
+            src="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1200"
+            alt="Team working together"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- HOME PAGE 2: NICHE SPECIFIC (SAAS / DIGITAL AGENCY) -->
+    <section id="home2" class="hero hero-niche">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>SaaS-Focused Design & Frontend Development</h2>
+          <p>
+            From marketing sites to dashboards, we create fast, responsive
+            interfaces that your users actually enjoy using.
+          </p>
+          <div class="hero-highlights">
+            <div class="highlight-box">
+              <h3>Landing Pages</h3>
+              <p>High-converting layouts tailored to your product.</p>
+            </div>
+            <div class="highlight-box">
+              <h3>Web Apps</h3>
+              <p>Clean, scalable UI for your SaaS platform.</p>
+            </div>
+            <div class="highlight-box">
+              <h3>Design Systems</h3>
+              <p>Consistent components to ship features faster.</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img
+            src="https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=1200"
+            alt="SaaS dashboard preview"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT US -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Us</h2>
+
+        <!-- Mission -->
+        <div class="about-block">
+          <h3>Our Mission</h3>
+          <p>
+            Our mission is to turn simple ideas into polished digital experiences
+            using clean design, solid code, and honest communication.
+          </p>
+        </div>
+
+        <!-- History -->
+        <div class="about-block">
+          <h3>Our History</h3>
+          <p>
+            DevStudio started as a one-person freelance practice in 2020 and
+            evolved into a small, focused team helping clients across different
+            industries build their online presence.
+          </p>
+        </div>
+
+        <!-- Team -->
+        <div class="about-block">
+          <h3>Our Team</h3>
+          <div class="team-grid">
+            <article class="team-card">
+              <img
+                src="https://images.pexels.com/photos/1181519/pexels-photo-1181519.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Team member"
+              />
+              <h4>Alex Johnson</h4>
+              <p>Founder & Lead Developer</p>
+            </article>
+            <article class="team-card">
+              <img
+                src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Team member"
+              />
+              <h4>Maria Chen</h4>
+              <p>UI/UX Designer</p>
+            </article>
+            <article class="team-card">
+              <img
+                src="https://images.pexels.com/photos/1181605/pexels-photo-1181605.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Team member"
+              />
+              <h4>Rahul Singh</h4>
+              <p>Frontend Engineer</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Testimonials -->
+        <div class="about-block">
+          <h3>Testimonials</h3>
+          <div class="testimonial-grid">
+            <article class="testimonial-card">
+              <p class="testimonial-text">
+                “They delivered our landing page on time and it converted better
+                than any previous version we had.”
+              </p>
+              <p class="testimonial-name">— Sarah Thompson, Startup Founder</p>
+            </article>
+            <article class="testimonial-card">
+              <p class="testimonial-text">
+                “Clean code, clear communication, and a really smooth
+                handover. We loved working with this team.”
+              </p>
+              <p class="testimonial-name">— James Carter, Product Manager</p>
+            </article>
+            <article class="testimonial-card">
+              <p class="testimonial-text">
+                “They quickly understood our SaaS product and created a UI that
+                our users instantly connected with.”
+              </p>
+              <p class="testimonial-name">— Emily Rodriguez, SaaS Founder</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES LIST -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Services</h2>
+        <div class="services-grid">
+          <article class="service-card">
+            <h3>Website Design</h3>
+            <p>
+              Modern, responsive layouts that make your brand look sharp on
+              every device.
+            </p>
+          </article>
+          <article class="service-card">
+            <h3>Frontend Development</h3>
+            <p>
+              HTML, CSS, and JavaScript implementations that are clean and easy
+              to maintain.
+            </p>
+          </article>
+          <article class="service-card">
+            <h3>Landing Pages</h3>
+            <p>
+              Single-page designs focused on conversions and clear messaging.
+            </p>
+          </article>
+          <article class="service-card">
+            <h3>Design Systems</h3>
+            <p>
+              Reusable UI components that keep your product consistent and fast
+              to build.
+            </p>
+          </article>
+          <article class="service-card">
+            <h3>Performance Optimization</h3>
+            <p>
+              Faster load times, better scores, and a smoother user experience.
+            </p>
+          </article>
+          <article class="service-card">
+            <h3>Maintenance & Support</h3>
+            <p>
+              Ongoing help to keep your site secure, updated, and working
+              reliably.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICE DETAILS PAGE -->
+    <section id="service-details" class="section">
+      <div class="container">
+        <h2 class="section-title">Service Details: Frontend Development</h2>
+
+        <div class="service-details-layout">
+          <div class="service-details-main">
+            <p>
+              Our frontend development service focuses on building usable,
+              accessible, and responsive interfaces using clean HTML and CSS.
+              We structure code so that it’s easy to extend as your product
+              grows.
+            </p>
+
+            <h3>What You Get</h3>
+            <ul>
+              <li>Responsive layouts for desktop, tablet, and mobile.</li>
+              <li>Clean, semantic HTML structure.</li>
+              <li>Organized CSS with reusable utility classes.</li>
+              <li>Basic animations and interactions where helpful.</li>
+            </ul>
+
+            <h3>FAQs</h3>
+            <div class="faq-list">
+              <details>
+                <summary>How long does a typical project take?</summary>
+                <p>
+                  Small landing page projects usually take 1–2 weeks, while
+                  larger sites may take 3–6 weeks depending on scope.
+                </p>
+              </details>
+              <details>
+                <summary>Do you work with existing designs?</summary>
+                <p>
+                  Yes. We can work from your Figma/Sketch designs or help refine
+                  existing layouts.
+                </p>
+              </details>
+              <details>
+                <summary>Can you support long-term maintenance?</summary>
+                <p>
+                  We offer ongoing support packages to handle updates and small
+                  feature improvements.
+                </p>
+              </details>
+            </div>
+          </div>
+
+          <aside class="service-pricing">
+            <h3>Pricing</h3>
+            <table class="pricing-table">
+              <thead>
+                <tr>
+                  <th>Plan</th>
+                  <th>Includes</th>
+                  <th>Starting From</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Starter</td>
+                  <td>1–2 pages, basic layout</td>
+                  <td>$300</td>
+                </tr>
+                <tr>
+                  <td>Growth</td>
+                  <td>Up to 5 pages, custom design</td>
+                  <td>$800</td>
+                </tr>
+                <tr>
+                  <td>Scale</td>
+                  <td>Multi-page site, ongoing support</td>
+                  <td>$1500</td>
+                </tr>
+              </tbody>
+            </table>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG LIST PAGE -->
+    <section id="blog" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Blog</h2>
+        <p class="section-intro">
+          Explore articles on design, development, and building digital products.
+          (Filter/Search placeholder – static for now.)
+        </p>
+
+        <!-- Simple "filter/search" placeholder -->
+        <div class="blog-filters">
+          <input type="text" placeholder="Search blog (UI only)" />
+          <select>
+            <option>All Categories</option>
+            <option>Design</option>
+            <option>Development</option>
+            <option>Product</option>
+          </select>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card">
+            <img
+              src="https://images.pexels.com/photos/196645/pexels-photo-196645.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Laptop and notebook"
+            />
+            <div class="blog-card-body">
+              <h3>Designing Clean Landing Pages</h3>
+              <p>
+                Simple structure, clear headings, and focused CTAs can transform
+                your landing page performance.
+              </p>
+              <a href="#blog1-detail" target="_blank" class="blog-link">
+                Read more
+              </a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <img
+              src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Code on a computer screen"
+            />
+            <div class="blog-card-body">
+              <h3>Why Responsive Layouts Still Matter</h3>
+              <p>
+                Users visit on all kinds of devices, and good responsive design
+                keeps them engaged.
+              </p>
+              <a href="#blog2-detail" target="_blank" class="blog-link">
+                Read more
+              </a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <img
+              src="https://images.pexels.com/photos/1181532/pexels-photo-1181532.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Team discussion"
+            />
+            <div class="blog-card-body">
+              <h3>Working With a Small Remote Team</h3>
+              <p>
+                Remote collaboration can be efficient with the right tools and
+                processes in place.
+              </p>
+              <a href="#blog3-detail" target="_blank" class="blog-link">
+                Read more
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG DETAILS (Open in new tab via #hash + target="_blank") -->
+
+    <!-- BLOG 1 DETAIL -->
+    <section id="blog1-detail" class="section blog-detail">
+      <div class="container blog-detail-layout">
+        <article class="blog-detail-main">
+          <p class="blog-back-link">
+            <a href="#blog">&larr; Back to Blog List</a>
+          </p>
+          <h2>Designing Clean Landing Pages</h2>
+          <p class="blog-meta">Posted on July 10, 2025 • Category: Design</p>
+          <img
+            class="blog-detail-image"
+            src="https://images.pexels.com/photos/196645/pexels-photo-196645.jpeg?auto=compress&cs=tinysrgb&w=1200"
+            alt="Laptop and notebook on a desk"
+          />
+          <p>
+            A landing page is often the first impression your product makes.
+            Keeping it focused and simple can significantly improve conversions.
+            Start by defining a single main goal for the page: sign-ups,
+            downloads, demo requests, or something else.
+          </p>
+          <p>
+            Use clear headings, short sections of copy, and enough white space
+            so users can quickly scan. Avoid overwhelming visitors with too many
+            options. One strong CTA is usually more effective than several
+            competing ones.
+          </p>
+          <p>
+            Finally, test different versions of your headline and CTA. Even
+            small changes to wording and layout can create meaningful
+            improvements over time.
+          </p>
+        </article>
+
+        <aside class="blog-detail-sidebar">
+          <div class="sidebar-block">
+            <h3>About This Blog</h3>
+            <p>
+              We share short, practical ideas on building and improving digital
+              products with simple, modern interfaces.
+            </p>
+          </div>
+          <div class="sidebar-block">
+            <h3>Categories</h3>
+            <ul>
+              <li>Design</li>
+              <li>Development</li>
+              <li>Product</li>
+              <li>Process</li>
+            </ul>
+          </div>
+          <div class="sidebar-block">
+            <h3>Recent Posts</h3>
+            <ul>
+              <li>Why Responsive Layouts Still Matter</li>
+              <li>Working With a Small Remote Team</li>
+              <li>Design Systems for Small Products</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- BLOG 2 DETAIL -->
+    <section id="blog2-detail" class="section blog-detail">
+      <div class="container blog-detail-layout">
+        <article class="blog-detail-main">
+          <p class="blog-back-link">
+            <a href="#blog">&larr; Back to Blog List</a>
+          </p>
+          <h2>Why Responsive Layouts Still Matter</h2>
+          <p class="blog-meta">Posted on August 2, 2025 • Category: Development</p>
+          <img
+            class="blog-detail-image"
+            src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=1200"
+            alt="Code on laptop"
+          />
+          <p>
+            Even today, users access websites and apps from a wide range of
+            devices and screen sizes. A layout that only looks good on desktop
+            is likely to lose a big portion of your audience.
+          </p>
+          <p>
+            Responsive design starts with flexible grids, proportional spacing,
+            and content that can reflow gracefully. Avoid fixed heights, and
+            test at multiple breakpoints.
+          </p>
+          <p>
+            Simple CSS techniques like percentage-based widths, max-width
+            containers, and mobile-first media queries are often enough to give
+            users a smooth experience on any device.
+          </p>
+        </article>
+
+        <aside class="blog-detail-sidebar">
+          <div class="sidebar-block">
+            <h3>Tip</h3>
+            <p>
+              Try designing your layout in a narrow viewport first, then expand
+              it. This helps ensure mobile users get a solid experience.
+            </p>
+          </div>
+          <div class="sidebar-block">
+            <h3>Related Topics</h3>
+            <ul>
+              <li>CSS Grid Basics</li>
+              <li>Flexbox Layouts</li>
+              <li>Performance on Mobile</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- BLOG 3 DETAIL -->
+    <section id="blog3-detail" class="section blog-detail">
+      <div class="container blog-detail-layout">
+        <article class="blog-detail-main">
+          <p class="blog-back-link">
+            <a href="#blog">&larr; Back to Blog List</a>
+          </p>
+          <h2>Working With a Small Remote Team</h2>
+          <p class="blog-meta">Posted on September 15, 2025 • Category: Process</p>
+          <img
+            class="blog-detail-image"
+            src="https://images.pexels.com/photos/1181532/pexels-photo-1181532.jpeg?auto=compress&cs=tinysrgb&w=1200"
+            alt="Remote team discussion"
+          />
+          <p>
+            Small remote teams can move quickly, but they still need structure.
+            Clear communication and predictable routines keep everyone aligned.
+          </p>
+          <p>
+            Start with simple rituals: a short weekly check-in, a shared task
+            board, and a single source of truth for design and copy. Avoid
+            adding tools or processes unless they solve a real problem.
+          </p>
+          <p>
+            Most importantly, write things down. Document decisions, share small
+            updates, and make it easy for teammates in different time zones to
+            catch up without extra meetings.
+          </p>
+        </article>
+
+        <aside class="blog-detail-sidebar">
+          <div class="sidebar-block">
+            <h3>Tools We Like</h3>
+            <ul>
+              <li>Shared docs</li>
+              <li>Lightweight task boards</li>
+              <li>Async video updates</li>
+            </ul>
+          </div>
+          <div class="sidebar-block">
+            <h3>More Posts</h3>
+            <ul>
+              <li>Planning Small Sprints</li>
+              <li>Sharing Design Feedback</li>
+              <li>Onboarding New Team Members</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CONTACT US -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <h2 class="section-title">Contact Us</h2>
+          <p>
+            Have a project in mind? Send us a message and we’ll get back to you.
+          </p>
+
+          <div class="contact-details">
+            <p><strong>Address:</strong> 123 Remote Lane, Web City</p>
+            <p><strong>Email:</strong> hello@devstudio.example</p>
+            <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+          </div>
+
+          <div class="map-wrapper">
+            <iframe
+              title="Office Location"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.843821764222!2d144.95565131531063!3d-37.81732397975167!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDQ5JzAyLjQiUyAxNDTCsDU3JzI1LjMiRQ!5e0!3m2!1sen!2s!4v1600000000000"
+              width="100%"
+              height="220"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <h3>Send a Message</h3>
+          <form class="contact-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input id="name" type="text" placeholder="Your name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" type="email" placeholder="you@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input id="subject" type="text" placeholder="Project, question, etc." />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                rows="4"
+                placeholder="Tell us a bit about your project..."
+              ></textarea>
+            </div>
+            <button type="submit" class="btn">Submit</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 DevStudio. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
